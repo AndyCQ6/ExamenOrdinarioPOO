@@ -1,4 +1,4 @@
-# Crónicas de Ébano — Examen Ordinario de POO
+# Examen Ordinario de POO
 
 Programa de consola en Java 17 que modela el videojuego de rol "Crónicas de Ébano".
 
@@ -38,3 +38,9 @@ Programa de consola en Java 17 que modela el videojuego de rol "Crónicas de Éb
 8. **Excepciones:** `CapacidadExcedidaException` (propia) al exceder el peso; `IllegalStateException` al agregar un cuarto miembro; `IllegalArgumentException` para datos inválidos.
 9. **Ambigüedad: usar un arma.** El enunciado no dice qué hace. Se decidió que la equipa (queda como `armaEquipada`) sin cambiar las fórmulas obligatorias.
 10. **Ambigüedad: a quién se ataca.** En cada ronda, cada personaje vivo ataca al primer enemigo vivo y luego cada enemigo vivo ataca al primer personaje vivo.
+
+
+## Capturas de ejecución 
+
+<img width="1746" height="963" alt="Captura de pantalla 2026-12-06 165000" src="https://github.com/user-attachments/assets/f2a48c01-ce48-49bb-be8b-3ce755bb5cd6" />
+<img width="963" height="251" alt="Captura de pantalla 2026-12-06 164901" src="https://github.com/user-attachments/assets/97f00401-5959-45f3-b8fe-6d93ecfb161b" />
